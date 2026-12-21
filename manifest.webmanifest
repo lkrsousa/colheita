@@ -1,0 +1,11 @@
+{
+  "name": "Colheita",
+  "short_name": "Colheita",
+  "description": "Roda da vida, reflexão do ano e metas.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#f3c34b",
+  "lang": "pt-BR",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
